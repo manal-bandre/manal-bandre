@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+    <TextView android:id="@+id/tvAdminConfigHint" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etDoctorId" android:hint="Doctor ID" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnVerifyDoctor" android:text="Verify Doctor" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnLoadSystemActivity" android:text="Monitor System Activity" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/tvAdminLog" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="12dp"/>
+</LinearLayout>

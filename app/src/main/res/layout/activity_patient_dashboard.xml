@@ -1,0 +1,11 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+    <TextView android:text="Patient Dashboard" android:textSize="22sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnGenerateQr" android:text="Generate Patient QR" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnUploadReport" android:text="Upload Medical Report" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnPrescriptionHistory" android:text="View Prescription History" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnReminders" android:text="Medicine Reminder Dashboard" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etMedicineName" android:hint="Medicine Name" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etDosage" android:hint="Dosage" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnAddReminder" android:text="Schedule Reminder" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout></ScrollView>

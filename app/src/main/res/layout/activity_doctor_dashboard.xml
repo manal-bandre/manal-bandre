@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+    <TextView android:text="Doctor Dashboard" android:textSize="22sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnScanQr" android:text="Scan Patient QR" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etPatientId" android:hint="Patient ID" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etMedicine" android:hint="Medicine" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etDosage" android:hint="Dosage" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnAddPrescription" android:text="Add Prescription" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnUploadDiagnosis" android:text="Upload Diagnosis Report" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>
