@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+    <Button android:id="@+id/btnStartScan" android:text="Start QR Scan" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/tvScanResult" android:text="Scan result appears here" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="12dp"/>
+    <Button android:id="@+id/btnFetchHistory" android:text="Access Patient History" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>
